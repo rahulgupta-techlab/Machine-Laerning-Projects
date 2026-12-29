@@ -1,0 +1,71 @@
+{
+  "quality": {
+    "cases": 1050,
+    "events": 15214,
+    "missing_timestamps": 0,
+    "exact_duplicates": 7,
+    "cases_not_starting_with_registration": 55,
+    "cases_without_release": 268
+  },
+  "targets": {
+    "IV Antibiotics": {
+      "limit_min": 60,
+      "patients_with_triage": 1049,
+      "step_recorded": 823,
+      "in_time": 342,
+      "in_time_pct": 41.6,
+      "before_triage": 0,
+      "median_min": 92.0
+    },
+    "LacticAcid": {
+      "limit_min": 180,
+      "patients_with_triage": 1049,
+      "step_recorded": 859,
+      "in_time": 848,
+      "in_time_pct": 98.7,
+      "before_triage": 139,
+      "median_min": 11.2
+    }
+  },
+  "groups": [
+    {
+      "flag": "disfuncorg",
+      "n_yes": 67,
+      "n_no": 756,
+      "median_yes": 82.1,
+      "median_no": 96.3,
+      "diff_95ci": [
+        -66.7,
+        7.4
+      ]
+    },
+    {
+      "flag": "hypotensie",
+      "n_yes": 54,
+      "n_no": 769,
+      "median_yes": 87.3,
+      "median_no": 92.8,
+      "diff_95ci": [
+        -53.3,
+        26.9
+      ]
+    },
+    {
+      "flag": "hypoxie",
+      "n_yes": 19,
+      "n_no": 804,
+      "median_yes": 87.7,
+      "median_no": 92.5,
+      "diff_95ci": [
+        -80.4,
+        60.4
+      ]
+    }
+  ],
+  "median_stay_days": 5.6,
+  "return_28d": 111,
+  "return_28d_pct": 14.2,
+  "intensive_care": 110,
+  "variants": 846,
+  "cases_with_unique_variant": 784
+}
